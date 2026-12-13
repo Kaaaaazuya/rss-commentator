@@ -620,6 +620,8 @@ github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.27 h1:Y3fggkS
 github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.27/go.mod h1:2UgFKpl6nTyzdimoqEIlm8ceTSpLFZxVK0KXzEsLSVE=
 github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.28 h1:QjhcBMhr+0fajLemzJqm4wwEzucy/dLcQ92Cec1fGRA=
 github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.28/go.mod h1:eeTLguv3wx9IQtG1pc7n1FDx6EPJ+gGCR7HaumFVVm0=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.29 h1:G+mIa9CRku2Qps0+8vnEfIQXtjrdY8MdUq3Yvpw1UNw=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.29/go.mod h1:6NfNUnkDqdbYS0TGedgtDETj9UtXhjhB/3C2nS62ziU=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.16.30 h1:x793wxmUWVDhshP8WW2mlnXuFrO4cOd3HLBroh1paFw=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.16.30/go.mod h1:Jpne2tDnYiFascUEs2AWHJL9Yp7A5ZVy3TNyxaAjD6M=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.16.32 h1:KAXP9JSHO1vKGCr5f4O6WmlVKLFFXgWYAGoJosorxzU=
@@ -1320,6 +1322,8 @@ github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.48.4 h1:85TcUmR5k987vh03
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.48.4/go.mod h1:1N+eCB/grdKoIq1tRq2i/vMp/c0/85NAk+b8TcGB4oY=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.49.0 h1:2LAQNe9lPPw9pW65RhiC3n00H6T3reUQ5PBiBLTjv6I=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.49.0/go.mod h1:1N+eCB/grdKoIq1tRq2i/vMp/c0/85NAk+b8TcGB4oY=
+github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.49.1 h1:aOgmUiy8FwonC92q3bajYkZMAC79aIM1Mk9qdixCcjk=
+github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.49.1/go.mod h1:1N+eCB/grdKoIq1tRq2i/vMp/c0/85NAk+b8TcGB4oY=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.12.3 h1:eAh2A4b5IzM/lum78bZ590jy36+d/aFLgKF/4Vd1xPE=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.12.3/go.mod h1:0yKJC/kb8sAnmlYa6Zs3QVYqaC8ug2AbnNChv5Ox3uA=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.12.4 h1:CXV68E2dNqhuynZJPB80bhPQwAKqBWVer887figW6Jc=
@@ -2190,6 +2194,8 @@ github.com/tmc/langchaingo v0.1.15 h1:zbRfW3RiX8SSX9ck0P1y3Q7FV6VRwusRSKFykaZOh/
 github.com/tmc/langchaingo v0.1.15/go.mod h1:aKKYXYoqhIDEv7WKdpnnCLRaqXic69cX9MnDUk72378=
 github.com/tmc/langchaingo v0.1.16 h1:mitygTdlONhGAvQUXzQPGFUlQpjlfdOYBPs51HdUVtI=
 github.com/tmc/langchaingo v0.1.16/go.mod h1:ql3/i7xX4//B5q3LQ0sjLnorsY2niME4MSCJgz5VTso=
+github.com/tmc/langchaingo v0.1.17 h1:/cX8VoqWcDnfIV4jqphHqX9tRT1RYvPEdspR3NhkVd8=
+github.com/tmc/langchaingo v0.1.17/go.mod h1:L76vco4Slaz/X9P3G2zNhaBOLiYjeB5YVteS9ZTqLhc=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.uber.org/multierr v1.10.0 h1:S0h4aNzvfcFsC3dRF1jLoaov7oRaKqRGC/pUEJ2yvPQ=
