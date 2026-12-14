@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1
-	github.com/tmc/langchaingo v0.1.17
+	github.com/tmc/langchaingo v0.1.18
 	go.uber.org/zap v1.28.0
 	gopkg.in/guregu/null.v3 v3.5.0
 )

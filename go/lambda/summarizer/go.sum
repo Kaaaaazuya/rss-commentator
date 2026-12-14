@@ -2196,6 +2196,8 @@ github.com/tmc/langchaingo v0.1.16 h1:mitygTdlONhGAvQUXzQPGFUlQpjlfdOYBPs51HdUVt
 github.com/tmc/langchaingo v0.1.16/go.mod h1:ql3/i7xX4//B5q3LQ0sjLnorsY2niME4MSCJgz5VTso=
 github.com/tmc/langchaingo v0.1.17 h1:/cX8VoqWcDnfIV4jqphHqX9tRT1RYvPEdspR3NhkVd8=
 github.com/tmc/langchaingo v0.1.17/go.mod h1:L76vco4Slaz/X9P3G2zNhaBOLiYjeB5YVteS9ZTqLhc=
+github.com/tmc/langchaingo v0.1.18 h1:TUXY5N32jNnQE/791dtTlXRpc3Y4X2yHwXQw3SgUF2Q=
+github.com/tmc/langchaingo v0.1.18/go.mod h1:Wbcc+M+W+VS27ZcfF1Pxvn4E1JBTBMIN4PQdUjR+fJs=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.uber.org/multierr v1.10.0 h1:S0h4aNzvfcFsC3dRF1jLoaov7oRaKqRGC/pUEJ2yvPQ=
